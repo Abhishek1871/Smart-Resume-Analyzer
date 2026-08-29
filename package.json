@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"cd smart-resume-analyzer/backend && npm run dev\" \"cd smart-resume-analyzer/frontend && npm run dev\"",
+    "start": "concurrently \"cd smart-resume-analyzer/backend && npm start\" \"cd smart-resume-analyzer/frontend && npm run dev\"",
+    "build": "cd smart-resume-analyzer/frontend && npm run build",
+    "test": "cd smart-resume-analyzer/frontend && npm run test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

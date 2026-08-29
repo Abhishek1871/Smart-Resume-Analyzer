@@ -1,0 +1,28 @@
+{
+  "name": "smart-resume-analyzer-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Smart Resume Analyzer",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.10.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "firebase-admin": "^12.0.0",
+    "mammoth": "^1.6.0",
+    "multer": "^1.4.5-lts.1",
+    "pdf-parse": "^1.1.1",
+    "pdfjs-dist": "^5.6.205"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}

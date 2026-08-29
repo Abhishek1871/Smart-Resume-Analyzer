@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "Bash(npm init *)",
+      "Bash(npm run *)",
+      "Bash(python resume_parser.py -)",
+      "Bash(python *)",
+      "Bash(npx vite *)"
+    ]
+  }
+}
